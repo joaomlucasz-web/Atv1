@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ex 4</title>
+    <script>
+        class Carro  {
+            constructor(marca, modelo, ano) {
+                this.marca = marca;
+                this.modelo = modelo;
+                this.ano = ano;
+            }
+        }
+        const carro1 = new Carro("Volkswagem", "Fusca'", 1988);
+        const carro2 = new Carro("Ka", "Ford", 2007);
+        const carro3 = new Carro("Toyota", "Corolla", 2023);
+
+        const carros = [carro1, carro2, carro3];
+
+        console.log("Modelos dos carros:");
+
+        carros.forEach(carro => {
+            console.log(carro.modelo);
+        })
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
